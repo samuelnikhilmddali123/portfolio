@@ -7,7 +7,6 @@ import Home from './pages/Home';
 import About from './pages/About';
 import ProjectsPage from './pages/ProjectsPage';
 import ProjectDetails from './pages/ProjectDetails';
-import ServicesPage from './pages/ServicesPage';
 import ClientsPage from './pages/ClientsPage';
 import CompanyPage from './pages/CompanyPage';
 import Loader from './components/Loader';
@@ -57,7 +56,6 @@ const AppContent = () => {
                 <Route path="/about" element={<About />} />
                 <Route path="/projects" element={<ProjectsPage />} />
                 <Route path="/projects/:id" element={<ProjectDetails />} />
-                <Route path="/services" element={<ServicesPage />} />
                 <Route path="/clients" element={<ClientsPage />} />
                 <Route path="/company" element={<CompanyPage />} />
               </Routes>
