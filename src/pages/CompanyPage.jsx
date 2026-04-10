@@ -6,7 +6,6 @@ import { Link } from 'react-router-dom';
 
 const CompanyPage = () => {
     const stats = [
-        { label: "Years of Excellence", value: "5+" },
         { label: "Enterprise Clients", value: "20+" },
         { label: "Projects Delivered", value: "50+" },
         { label: "Team Strength", value: "15+" }
@@ -68,7 +67,7 @@ const CompanyPage = () => {
 
             {/* Stats Counter */}
             <div className="max-w-7xl mx-auto px-6 mb-32">
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     {stats.map((stat, idx) => (
                         <motion.div
                             key={idx}

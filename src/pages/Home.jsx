@@ -58,9 +58,6 @@ const Hero = () => {
                     <Link to="/projects" className="group px-8 py-4 bg-white text-black font-bold rounded-lg hover:bg-gray-200 transition-all flex items-center gap-2">
                         View My Work <ArrowRight className="group-hover:translate-x-1 transition-transform" size={18} />
                     </Link>
-                    <Link to="/contact" className="px-8 py-4 bg-transparent border border-white/20 text-white font-medium rounded-lg hover:bg-white/5 hover:border-white/40 transition-all backdrop-blur-sm">
-                        Contact Me
-                    </Link>
                 </motion.div>
             </div>
         </section>

@@ -10,7 +10,6 @@ import ProjectDetails from './pages/ProjectDetails';
 import ServicesPage from './pages/ServicesPage';
 import ClientsPage from './pages/ClientsPage';
 import CompanyPage from './pages/CompanyPage';
-import ContactPage from './pages/ContactPage';
 import Loader from './components/Loader';
 import Scene from './components/ThreeScene';
 
@@ -61,7 +60,6 @@ const AppContent = () => {
                 <Route path="/services" element={<ServicesPage />} />
                 <Route path="/clients" element={<ClientsPage />} />
                 <Route path="/company" element={<CompanyPage />} />
-                <Route path="/contact" element={<ContactPage />} />
               </Routes>
             </AnimatePresence>
           </main>

@@ -1,7 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Code, Database, Globe, Cpu, Award, Briefcase, Calendar, Star } from 'lucide-react';
-import GlassCard from '../components/GlassCard';
+import { Code, Database, Globe, Cpu, Award } from 'lucide-react';
 
 const Intro = () => {
     return (
@@ -31,84 +30,7 @@ const Intro = () => {
     );
 };
 
-const Stats = () => {
-    const stats = [
-        { label: "Projects Delivered", value: "10+", icon: <Briefcase /> },
-        { label: "Industries Served", value: "5+", icon: <Globe /> },
-        { label: "Years Experience", value: "4+", icon: <Calendar /> },
-        { label: "Client Satisfaction", value: "100%", icon: <Star /> }
-    ];
 
-    return (
-        <section className="py-12 relative z-20 -mt-20">
-            <div className="max-w-6xl mx-auto px-6">
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-                    {stats.map((stat, idx) => (
-                        <motion.div
-                            key={idx}
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: idx * 0.1 }}
-                        >
-                            <GlassCard className="p-6 text-center border-accent/20">
-                                <div className="text-accent mb-4 flex justify-center opacity-80">{stat.icon}</div>
-                                <div className="text-4xl font-bold text-white mb-2">{stat.value}</div>
-                                <div className="text-sm text-gray-400 uppercase tracking-widest">{stat.label}</div>
-                            </GlassCard>
-                        </motion.div>
-                    ))}
-                </div>
-            </div>
-        </section>
-    );
-};
-
-const Timeline = () => {
-    const events = [
-        { year: "2024", title: "Lead Developer", desc: "Spearheading enterprise architecture and team leadership at Stackvil." },
-        { year: "2023", title: "Scale & Performance", desc: "Optimized high-traffic applications for fintech clients." },
-        { year: "2022", title: "Joined Stackvil", desc: "Started journey as a core developer contributing to SaaS products." },
-        { year: "2021", title: "The Beginning", desc: "Freelance full-stack development and open source contributions." }
-    ];
-
-    return (
-        <section className="py-24 bg-secondary/30">
-            <div className="max-w-4xl mx-auto px-6">
-                <motion.h2
-                    initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
-                    className="text-3xl font-bold text-white mb-16 text-center"
-                >
-                    My Journey
-                </motion.h2>
-
-                <div className="relative border-l-2 border-white/10 ml-4 md:ml-0 space-y-12">
-                    {events.map((event, idx) => (
-                        <motion.div
-                            key={idx}
-                            initial={{ opacity: 0, x: -20 }}
-                            whileInView={{ opacity: 1, x: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: idx * 0.2 }}
-                            className="relative pl-12 md:pl-0"
-                        >
-                            <div className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-accent shadow-[0_0_10px_#2563eb]" />
-                            <div className={`md:flex items-start justify-between ${idx % 2 === 0 ? 'md:flex-row-reverse' : ''} gap-8 group`}>
-                                <div className="hidden md:block w-1/2" />
-                                <div className={`md:w-1/2 ${idx % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
-                                    <span className="text-accent font-mono text-xl">{event.year}</span>
-                                    <h3 className="text-2xl font-bold text-white mt-2 mb-4 group-hover:text-accent transition-colors">{event.title}</h3>
-                                    <p className="text-gray-400 leading-relaxed">{event.desc}</p>
-                                </div>
-                            </div>
-                        </motion.div>
-                    ))}
-                </div>
-            </div>
-        </section>
-    );
-};
 
 const Skills = () => {
     const skills = [
@@ -187,8 +109,6 @@ const About = () => {
             className="min-h-screen pt-20"
         >
             <Intro />
-            <Stats />
-            <Timeline />
             <Skills />
             <Philosophy />
         </motion.div>
